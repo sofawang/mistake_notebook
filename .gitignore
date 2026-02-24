@@ -1,0 +1,50 @@
+# 环境变量（含密钥，严禁提交）
+backend/.env
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+venv/
+.venv/
+env/
+.Python
+
+# 上传的图片文件
+backend/uploads/
+
+# 日志文件
+backend/logs/
+backend/backend.log
+*.log
+
+# 数据库文件
+*.db
+*.sqlite3
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# 前端依赖和构建产物
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# 测试覆盖率
+.coverage
+htmlcov/
+.pytest_cache/
